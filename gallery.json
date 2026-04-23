@@ -1,0 +1,64 @@
+{
+  "gallery": [
+    {
+      "image": "https://www.bucketlistly.blog/posts/best-free-travel-images",
+      "title": "Lush Green Lawn",
+      "category": "venue"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=600&q=80",
+      "title": "Stage & Mandap Setup",
+      "category": "wedding"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600&q=80",
+      "title": "Comfortable Guest Rooms",
+      "category": "venue"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=600&q=80",
+      "title": "Birthday Celebrations",
+      "category": "celebration"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=600&q=80",
+      "title": "Grand Wedding Reception",
+      "category": "wedding"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1478146059778-26028b07395a?w=600&q=80",
+      "title": "Open Event Area",
+      "category": "venue"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1604604048536-c083e1587608?w=600&q=80",
+      "title": "Magical Evening Ambiance",
+      "category": "celebration"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1507504031003-b417219a0fde?w=600&q=80",
+      "title": "Cultural Ceremonies",
+      "category": "wedding"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=600&q=80",
+      "title": "Bridal Preparations",
+      "category": "wedding"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=600&q=80",
+      "title": "Evening Lighting Setup",
+      "category": "celebration"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1544078751-58fee2d8a03b?w=600&q=80",
+      "title": "Floral Decorations",
+      "category": "wedding"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=600&q=80",
+      "title": "Table Arrangements",
+      "category": "celebration"
+    }
+  ]
+}

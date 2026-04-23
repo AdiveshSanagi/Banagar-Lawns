@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery – Banagar Lawns & Marriage Hall</title>
+  <meta name="description" content="Browse our gallery of beautiful weddings, receptions, and celebrations hosted at Banagar Lawns & Marriage Hall in Karnataka.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar scrolled" role="navigation">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">BL</span>
+        Banagar Lawns
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#facilities">Facilities</a></li>
+        <li><a href="index.html#venues">Venues</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="marriage-hall.html">Marriage Hall</a></li>
+        <li><a href="index.html#contact" class="nav-cta">Book Now</a></li>
+      </ul>
+      <button class="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== GALLERY PAGE HERO ===== -->
+  <section class="gallery-page-hero">
+    <div class="container">
+      <div class="ornament-line">
+        <span class="line"></span>
+        <span class="diamond"></span>
+        <span class="line"></span>
+      </div>
+      <h2 class="section-title">Our <em style="color:var(--gold-light)">Gallery</em></h2>
+      <p class="section-desc">Every celebration at Banagar Lawns tells a unique story. Explore moments from weddings, receptions, birthday parties, and more — all hosted at our beautiful venue.</p>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY WITH FILTERS ===== -->
+  <section class="gallery-preview section-padding">
+    <div class="container">
+      <div class="gallery-filters reveal">
+        <button class="filter-btn active" data-filter="all">All Photos</button>
+        <button class="filter-btn" data-filter="wedding">Weddings</button>
+        <button class="filter-btn" data-filter="celebration">Celebrations</button>
+        <button class="filter-btn" data-filter="venue">Venue</button>
+      </div>
+      <div class="gallery-grid" id="gallery-grid">
+        <div class="gallery-loader" id="gallery-loader">Loading gallery…</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EASY UPDATE ===== -->
+  <section class="easy-update">
+    <div class="container">
+      <div class="easy-update-inner reveal">
+        <div class="easy-update-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><line x1="9" y1="15" x2="15" y2="15"/></svg>
+        </div>
+        <div>
+          <h4>Easy Gallery Updates</h4>
+          <p>Adding new photos is simple — just upload the image and add its filename to the <strong>gallery.json</strong> file. No code changes needed. The website will automatically display the new image in the gallery.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BOOKING CTA ===== -->
+  <section class="booking-cta">
+    <div class="booking-cta-bg">
+      <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=1400&q=80" alt="Venue">
+    </div>
+    <div class="booking-cta-overlay"></div>
+    <div class="booking-cta-content reveal">
+      <h2>Love What You See?</h2>
+      <p>Book Banagar Lawns for your next celebration and create beautiful memories of your own.</p>
+      <a href="index.html#contact" class="btn btn-gold">Book Your Event</a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <span class="logo-icon" style="border-color:var(--gold-light);color:var(--gold-light)">BL</span>
+            Banagar Lawns
+          </a>
+          <p>Banagar Lawns & Marriage Hall is a premier event destination in Bagalkot district, Karnataka, hosting memorable celebrations for over 15 years.</p>
+        </div>
+        <div>
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="index.html#about">About Us</a></li>
+            <li><a href="index.html#facilities">Facilities</a></li>
+            <li><a href="index.html#venues">Our Venues</a></li>
+            <li><a href="index.html#events">Events</a></li>
+            <li><a href="gallery.html">Photo Gallery</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Our Venues</h5>
+          <ul>
+            <li><a href="index.html#venues">Green Lawn</a></li>
+            <li><a href="marriage-hall.html">Marriage Hall</a></li>
+            <li><a href="index.html#contact">Book a Visit</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Contact</h5>
+          <ul>
+            <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+            <li><a href="mailto:info@Banagarlawns.com">info@Banagarlawns.com</a></li>
+            <li><a href="#">Banagar Lawns, Dharwad, Karnataka</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 <span>Banagar Lawns & Marriage Hall</span>. All rights reserved.</p>
+        <p>Crafted with care for unforgettable celebrations.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close">&times;</button>
+    <img src="" alt="">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
